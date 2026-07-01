@@ -1,6 +1,6 @@
 # XYModel.jl
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/JakeWitter/XYModel.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/JakeWitter/XYModel.jl/actions/workflows/CI.yml)
 
 A Julia package for simulating the 2D XY spin model using Metropolis-Hastings Monte Carlo.
 
