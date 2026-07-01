@@ -29,6 +29,8 @@ end
     @test size(m2) == (5, 5, 5)
     @test size(p_changes) == (5,)
 
-    returned = model((5, 5), n_steps=1000, desired_rate=1.0, show_progress=false, return_if_clamped=true)
-    @test returned == true
+    returned = model((5, 5), n_steps=1000, desired_rate=1.0, show_progress=false,
+        width_change=1.0, return_if_clamped=true
+    )
+    @test returned == 1
 end
