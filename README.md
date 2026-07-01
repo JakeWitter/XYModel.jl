@@ -16,7 +16,7 @@ favouring alignment.
 ## Installation
 
 ```julia
-] add https://github.com/USERNAME/XYModel.jl
+] add https://github.com/JakeWitter/XYModel.jl
 ```
 
 ## Usage
