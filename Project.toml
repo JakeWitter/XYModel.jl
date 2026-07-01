@@ -1,0 +1,16 @@
+name = "XYModel"
+uuid = "fc7d4caf-51e2-485b-a1bc-0961fedba2b0"
+version = "0.1.0"
+authors = ["Jake Witter <jw16732@bristol.ac.uk>"]
+
+[deps]
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+ProgressMeter = "92933f4c-e287-5a05-a399-4b506db050ca"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+
+[compat]
+julia = "1.9"
+Distributions = "0.25"
+ProgressMeter = "1"
+StatsBase = "0.34"
+
